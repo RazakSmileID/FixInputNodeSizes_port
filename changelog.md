@@ -1,3 +1,7 @@
+# v1.1.1 
+- Fixed issue with positioning of level name label in *EditLevelLayer* when the level is uploaded
+- Changed top-level export macro
+
 # v1.1.0 
 - Added input node fixes for `MoreOptionsLayer`
 - Added input node fixes for `ShareCommentLayer`

@@ -1,13 +1,13 @@
 #pragma once
 
 #ifdef GEODE_IS_WINDOWS
-#ifdef CW_FIXINPUTNODES_API_EXPORTING
+#ifdef FixInputNodeSizes_EXPORTS
 #define CW_FIXINPUTNODES_API_DLL __declspec(dllexport)
 #else
 #define CW_FIXINPUTNODES_API_DLL __declspec(dllimport)
 #endif
 #else
-#ifdef CW_FIXINPUTNODES_API_EXPORTING
+#ifdef FixInputNodeSizes_EXPORTS
 #define CW_FIXINPUTNODES_API_DLL __attribute__((visibility("default")))
 #else
 #define CW_FIXINPUTNODES_API_DLL

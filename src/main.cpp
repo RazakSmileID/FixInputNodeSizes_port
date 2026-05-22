@@ -74,14 +74,16 @@ class $modify(FTDINEditLevelLayer, EditLevelLayer) {
     bool init(GJGameLevel* level) {
         if (!EditLevelLayer::init(level)) return false;
 
-        if (auto name = getChildByID("level-name-input")) {
-            log::trace("node {} found", name->getID());
+        if (level->m_levelID <= 0) {  // label changes if uploaded idk
+            if (auto name = getChildByID("level-name-input")) {
+                log::trace("node {} found", name->getID());
 
-            if (auto nameBg = getChildByID("level-name-background")) {
-                name->setContentSize({
-                    nameBg->getScaledContentWidth() - 8.75f,
-                    nameBg->getScaledContentHeight(),
-                });
+                if (auto nameBg = getChildByID("level-name-background")) {
+                    name->setContentSize({
+                        nameBg->getScaledContentWidth() - 8.75f,
+                        nameBg->getScaledContentHeight(),
+                    });
+                };
             };
         };
 

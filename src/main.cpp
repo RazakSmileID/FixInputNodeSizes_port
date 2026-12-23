@@ -139,7 +139,7 @@ class $modify(FTDINMoreOptionsLayer, MoreOptionsLayer) {
 class $modify(FTDINShareCommentLayer, ShareCommentLayer) {
     INPUTNODEFIX_HOOK_ALL(layer::share_comment_layer);
 
-    bool init(gd::string title, int charLimit, CommentType type, int ID, gd::string desc) {
+    bool init(std::string title, int charLimit, CommentType type, int ID, std::string desc) {
         if (!ShareCommentLayer::init(std::move(title), charLimit, type, ID, std::move(desc))) return false;
 
         m_commentInput->setContentSize({m_commentInput->getScaledContentWidth() - 5.f, m_commentInput->getScaledContentHeight() - 2.5f});
@@ -183,7 +183,7 @@ class $modify(FTDINGJAccountSettingsLayer, GJAccountSettingsLayer) {
 class $modify(FTDINAccountLoginLayer, AccountLoginLayer) {
     INPUTNODEFIX_HOOK_ALL(layer::account_login_layer);
 
-    bool init(gd::string username) {
+    bool init(std::string username) {
         if (!AccountLoginLayer::init(std::move(username))) return false;
 
         m_usernameInput->setContentSize({m_usernameInput->getScaledContentWidth() - 5.f, m_usernameInput->getScaledContentHeight() - 10.f});
